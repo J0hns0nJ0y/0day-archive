@@ -1,10 +1,10 @@
 <div align="center">
- <h3> 🛡️ MICROSOFT ZER0-DAY POC ARCHIVE </h3>
+ <h3> 🛡️ ZER0-DAY POC ARCHIVE </h3>
  
-### A preserved reference collection of Microsoft zero-day proof-of-concept write-ups
+### A preserved reference collection of zero-day proof-of-concept write-ups
  
 ![Archive](https://img.shields.io/badge/type-archive-blue?style=for-the-badge)
-![Focus](https://img.shields.io/badge/focus-Microsoft-0078D4?style=for-the-badge&logo=microsoft&logoColor=white)
+![Focus](https://img.shields.io/badge/focus-ZeroDay-0078D4?style=for-the-badge&logo=0day&logoColor=white)
 ![Purpose](https://img.shields.io/badge/purpose-research%20%26%20education-green?style=for-the-badge)
 ![Status](https://img.shields.io/badge/status-actively%20maintained-brightgreen?style=for-the-badge)
  
@@ -14,7 +14,7 @@
  
 ## 📖 ABOUT
  
-This repository is an **archive of README write-ups** for publicly disclosed Microsoft zero-day proof-of-concepts (PoCs).
+This repository is an **archive of README write-ups** for publicly disclosed zero-day proof-of-concepts (PoCs).
  
 Original repositories can be deleted, taken down, or renamed at any time. If the original content goes extinct, this repository acts as a **reference and archive** so the research is not lost.
  
@@ -60,11 +60,21 @@ All credit for the content in this archive belongs to the original researchers. 
  
 ## 🗂️ ARCHIVE INDEX
  
-| # | Name | Original Author | Original Source | Archived |
+| # | Name | Original Author |  Source | Archived On |
 |---|------|-----------------|-----------------|----------|
-| 1 | _Fast Unlock_ | [MSNightmare](https://blog.projectnightcrawler.dev/) | [Link](https://github.com/MSNightmare/FastUnlock) | `2026-11-27` |
- 
- 
+| 1 | _BigDiskBuster_ | [MSNightmare](https://blog.projectnightcrawler.dev/) | [Link](https://github.com/J0hns0nJ0y/microsoft-0day-archive/tree/main/archives/BigDiskBuster) | `2026-11-27` |
+| 2 | _FalconFlank_ | [MSNightmare](https://blog.projectnightcrawler.dev/) | [Link](https://github.com/J0hns0nJ0y/microsoft-0day-archive/tree/main/archives/FalconFlank) | `2026-11-27` | 
+| 3 | FastUnlock | [MSNightmare](https://blog.projectnightcrawler.dev/) | [Link](https://github.com/J0hns0nJ0y/microsoft-0day-archive/tree/main/archives/FastUnlock) | `2026-11-30` |
+| 4 | GreatXML | [MSNightmare](https://blog.projectnightcrawler.dev/) | [Link](https://github.com/J0hns0nJ0y/microsoft-0day-archive/tree/main/archives/GreatXML) | `2026-11-30` |
+| 5 | GreenSection | [MSNightmare](https://blog.projectnightcrawler.dev/) | [Link](https://github.com/J0hns0nJ0y/microsoft-0day-archive/tree/main/archives/GreenSection) | `2026-11-30` |
+| 6 | HardBreacher | [MSNightmare](https://blog.projectnightcrawler.dev/) | [Link](https://github.com/J0hns0nJ0y/microsoft-0day-archive/tree/main/archives/HardBreacher) | `2026-11-30` |
+| 7 | LegacyHive | [MSNightmare](https://blog.projectnightcrawler.dev/) | [Link](https://github.com/J0hns0nJ0y/microsoft-0day-archive/tree/main/archives/LegacyHive) | `2026-11-30` |
+| 8 | PrettyPrague | [MSNightmare](https://blog.projectnightcrawler.dev/) | [Link](https://github.com/J0hns0nJ0y/microsoft-0day-archive/tree/main/archives/PrettyPrague) | `2026-11-30` |
+| 9 | RoguePlanet | [MSNightmare](https://blog.projectnightcrawler.dev/) | [Link](https://github.com/J0hns0nJ0y/microsoft-0day-archive/tree/main/archives/RoguePlanet) | `2026-11-30` |
+| 10 | ShieldBreak | [MSNightmare](https://blog.projectnightcrawler.dev/) | [Link](https://github.com/J0hns0nJ0y/microsoft-0day-archive/tree/main/archives/ShieldBreak) | `2026-11-30` |
+| 11 | ShieldCrash | [MSNightmare](https://blog.projectnightcrawler.dev/) | [Link](https://github.com/J0hns0nJ0y/microsoft-0day-archive/tree/main/archives/ShieldCrash) | `2026-11-30` |
+| 12 | SignDrop | [MSNightmare](https://blog.projectnightcrawler.dev/) | [Link](https://github.com/J0hns0nJ0y/microsoft-0day-archive/tree/main/archives/SignDrop) | `2026-11-30` | 
+
 ---
  
 ## 📁 REPOSITORY STRUCTURE
